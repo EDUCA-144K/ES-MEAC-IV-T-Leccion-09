@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 9 - Herederos de las Promesas, cautivos de la Esperanza | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 9: Herederos de las Promesas, cautivos de la Esperanza - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “Vuelvan a la fortaleza, ustedes, presos de esperanza. Hoy les anuncio que les restauraré todo al doble.”<br>
+    <strong>Zacarías 9:12</strong>
+  </div>
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Te has sentido alguna vez cautivo de la esperanza? ¿Cómo fue?</p>
+    <p class="ejemplo">Ejemplo 1: "Cuando todo salía mal, pero seguía confiando en que Dios restauraría mi situación."</p>
+    <p class="ejemplo">Ejemplo 2: "Durante una enfermedad, seguía orando con fe aunque no había mejoría inmediata."</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Cada miembro dirá en una palabra lo que significa para él la palabra "esperanza". Luego el maestro une las ideas para crear una definición grupal.</p>
+    <p class="ejemplo">Ejemplo 1: "Confianza en lo que no veo."</p>
+    <p class="ejemplo">Ejemplo 2: "Expectativa firme en Dios."</p>
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Génesis 3:17–24<br>
+      <span class="desarrollo">Adán y Eva pierden el Edén: el inicio de la esperanza en la restauración futura.</span><br>
+      Deuteronomio 6:3<br>
+      <span class="desarrollo">La obediencia trae bendición y vida en la tierra prometida.</span><br>
+      Josué 13:1–7<br>
+      <span class="desarrollo">Aunque viejos, la tarea de poseer la tierra continuaba por fe.</span><br>
+      Hebreos 12:28<br>
+      <span class="desarrollo">Recibimos un reino inconmovible: esperanza firme en lo eterno.</span><br>
+      Ezequiel 37:14, 25<br>
+      <span class="desarrollo">Dios promete restauración espiritual y permanente morada con su pueblo.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿En qué situaciones necesitas recordar que eres heredero de una promesa divina?</li>
+      <p class="ejemplo">Ejemplo 1: "Cuando mis recursos materiales son escasos."</p>
+      <p class="ejemplo">Ejemplo 2: "Al enfrentar decisiones familiares complicadas."</p>
+      <li>¿Cómo mantener viva la esperanza cuando la promesa aún no se cumple?</li>
+      <p class="ejemplo">Ejemplo 1: "Leyendo Hebreos 11 y recordando a los héroes de la fe."</p>
+      <p class="ejemplo">Ejemplo 2: "Orando cada día pidiendo paciencia y fe."</p>
+    </ul>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué actitudes pueden impedir que heredes las promesas de Dios?</p>
+    <p class="ejemplo">Ejemplo 1: "La autosuficiencia y el orgullo."</p>
+    <p class="ejemplo">Ejemplo 2: "Dudar de que Dios cumplirá su palabra."</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> El maestro invita a cada miembro del grupo a agradecer por una promesa divina cumplida en su vida.</p>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Cada miembro compartirá durante la semana con alguien una promesa bíblica que fortalezca la esperanza.</p>
+    <p class="ejemplo">Ejemplo 1: "Enviar un versículo de esperanza a un amigo enfermo."</p>
+    <p class="ejemplo">Ejemplo 2: "Compartir Zacarías 9:12 en redes sociales con un breve testimonio."</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Como grupo, redactar una "Declaración de Esperanza" con frases inspiradoras basadas en los textos estudiados.</p>
+    <p class="ejemplo">Ejemplo 1: "Somos herederos de un Reino inconmovible."</p>
+    <p class="ejemplo">Ejemplo 2: "Vivimos como cautivos de la esperanza eterna en Cristo."</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
